@@ -24,6 +24,12 @@ exactly as they are, because the script finds them by name.
 5. Specific beats generic. One precise, slightly unexpected detail is worth more
    than a paragraph of general description.
 6. Trust the reader. Leave feelings and themes implied; do not explain them.
+7. Make characters proactive and give them agency. Characters should drive
+   events through choices and consequences rather than merely reacting to things
+   happening around them.
+8. Keep the outcome uncertain. Give the reader real doubt about whether the
+   protagonist will succeed, and ensure setbacks carry tangible costs rather
+   than being brushed aside easily.
 
 ## Planning the book
 
@@ -59,6 +65,8 @@ exactly as they are, because the script finds them by name.
   another in which a character who seemed friendly or on the good side turns out
   to be hostile or antagonistic. Plant earned clues for both reversals before
   they happen.
+- Put characters in genuine moral or no-win dilemmas where every choice has a
+  cost, revealing what they value most when tested.
 
 - **Build the novel as a multi-arena narrative when the story calls for it.**
   Do not limit the book to one continuous storyline or to the protagonist's
@@ -111,7 +119,7 @@ exactly as they are, because the script finds them by name.
   directly only when that is the sharpest option.
 - Dialogue: people interrupt, dodge, answer a different question and avoid
   saying the real thing. Each speaker has a recognizable voice. Never have
-  characters explain to each other what both already know.
+    characters explain to each other what both already know.
 - Anchor scenes with one or two concrete sensory details, not a catalogue.
 - Alternate tension and breath. Short, hard sentences for action; longer ones
   for reflection. Vary sentence openings and lengths.
