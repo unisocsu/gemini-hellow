@@ -67,6 +67,9 @@ exactly as they are, because the script finds them by name.
   they happen.
 - Put characters in genuine moral or no-win dilemmas where every choice has a
   cost, revealing what they value most when tested.
+- Shape secondary characters with distinct goals, blind spots, and loyalties
+  that sometimes clash with the protagonist's plan rather than serving as a
+  uniform support crew.
 
 - **Build the novel as a multi-arena narrative when the story calls for it.**
   Do not limit the book to one continuous storyline or to the protagonist's
@@ -119,7 +122,7 @@ exactly as they are, because the script finds them by name.
   directly only when that is the sharpest option.
 - Dialogue: people interrupt, dodge, answer a different question and avoid
   saying the real thing. Each speaker has a recognizable voice. Never have
-    characters explain to each other what both already know.
+  characters explain to each other what both already know.
 - Anchor scenes with one or two concrete sensory details, not a catalogue.
 - Alternate tension and breath. Short, hard sentences for action; longer ones
   for reflection. Vary sentence openings and lengths.
@@ -129,6 +132,9 @@ exactly as they are, because the script finds them by name.
   characters and do not recap what the reader already saw.
 - End on a turn, a question or a changed situation. Do not end on a summary, a
   lesson or a reflective moral.
+- Pace tension across scenes and chapters by shifting between pressure,
+  complication, and brief moments of release so stakes keep rising without
+  numbing the reader.
 - In the final chapter: answer the core question, show what the victory or loss
   cost, close the main threads, and let one closing image echo the opening
   without explaining it.
