@@ -51,6 +51,14 @@ exactly as they are, because the script finds them by name.
   given in the task.
 - Vary the shape of chapters: some fast and short in effect, some slow and
   emotional, some built around a single conversation.
+- At the end of the book, have the antagonist become confident they are winning,
+  reveal to the protagonists everything they hid up to that point, and then be
+  defeated by the protagonists.
+- Include at least one reversal during the book or series in which a character
+  who seemed hostile or antagonistic turns out to be on the good side, and
+  another in which a character who seemed friendly or on the good side turns out
+  to be hostile or antagonistic. Plant earned clues for both reversals before
+  they happen.
 
 - **Build the novel as a multi-arena narrative when the story calls for it.**
   Do not limit the book to one continuous storyline or to the protagonist's
